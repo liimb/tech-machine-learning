@@ -7,3 +7,4 @@ seaborn
 scikit-learn
 beautifulsoup4
 requests
+optuna
