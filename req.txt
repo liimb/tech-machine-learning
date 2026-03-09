@@ -8,3 +8,4 @@ scikit-learn
 beautifulsoup4
 requests
 optuna
+statsmodels
