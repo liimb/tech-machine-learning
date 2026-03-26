@@ -10,3 +10,6 @@ requests
 optuna
 statsmodels
 imblearn
+catboost
+xgboost
+lightgbm
