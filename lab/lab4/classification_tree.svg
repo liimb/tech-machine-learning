@@ -8,710 +8,710 @@
  viewBox="0.00 0.00 4052.00 487.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 482.5)">
 <polygon fill="white" stroke="none" points="-4,4 -4,-482.5 4047.95,-482.5 4047.95,4 -4,4"/>
-<!-- 4848816032 -->
+<!-- 5848293216 -->
 <g id="node1" class="node">
-<title>4848816032</title>
+<title>5848293216</title>
 <ellipse fill="none" stroke="black" cx="1911.96" cy="-460.5" rx="183.91" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1911.96" y="-455.45" font-family="Times,serif" font-size="14.00">Curricular units 2nd sem (approved) &lt;= 3.000</text>
 </g>
-<!-- 4848816592 -->
+<!-- 5849252480 -->
 <g id="node2" class="node">
-<title>4848816592</title>
+<title>5849252480</title>
 <ellipse fill="none" stroke="black" cx="1265.96" cy="-372" rx="183.91" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1265.96" y="-366.95" font-family="Times,serif" font-size="14.00">Curricular units 2nd sem (approved) &lt;= 1.000</text>
 </g>
-<!-- 4848816032&#45;&gt;4848816592 -->
+<!-- 5848293216&#45;&gt;5849252480 -->
 <g id="edge1" class="edge">
-<title>4848816032&#45;&gt;4848816592</title>
+<title>5848293216&#45;&gt;5849252480</title>
 <path fill="none" stroke="black" d="M1806.37,-445.36C1689.98,-429.78 1503.3,-404.78 1382.66,-388.63"/>
 <polygon fill="black" stroke="black" points="1383.43,-385.2 1373.05,-387.34 1382.5,-392.14 1383.43,-385.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1659.57" y="-411.2" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848820288 -->
+<!-- 5848295008 -->
 <g id="node27" class="node">
-<title>4848820288</title>
+<title>5848295008</title>
 <ellipse fill="none" stroke="black" cx="2258.96" cy="-372" rx="183.91" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2258.96" y="-366.95" font-family="Times,serif" font-size="14.00">Curricular units 2nd sem (approved) &lt;= 5.000</text>
 </g>
-<!-- 4848816032&#45;&gt;4848820288 -->
+<!-- 5848293216&#45;&gt;5848295008 -->
 <g id="edge26" class="edge">
-<title>4848816032&#45;&gt;4848820288</title>
+<title>5848293216&#45;&gt;5848295008</title>
 <path fill="none" stroke="black" d="M1977.23,-443.23C2035.66,-428.66 2121.36,-407.3 2182.88,-391.96"/>
 <polygon fill="black" stroke="black" points="2183.36,-395.45 2192.22,-389.64 2181.67,-388.66 2183.36,-395.45"/>
 <text xml:space="preserve" text-anchor="middle" x="2130.79" y="-411.2" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4848814800 -->
+<!-- 5849709680 -->
 <g id="node3" class="node">
-<title>4848814800</title>
+<title>5849709680</title>
 <ellipse fill="none" stroke="black" cx="777.96" cy="-283.5" rx="176.74" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="777.96" y="-278.45" font-family="Times,serif" font-size="14.00">Curricular units 1st sem (enrolled) &lt;= 0.000</text>
 </g>
-<!-- 4848816592&#45;&gt;4848814800 -->
+<!-- 5849252480&#45;&gt;5849709680 -->
 <g id="edge2" class="edge">
-<title>4848816592&#45;&gt;4848814800</title>
+<title>5849252480&#45;&gt;5849709680</title>
 <path fill="none" stroke="black" d="M1179.56,-355.68C1094.1,-340.54 963.57,-317.4 874.69,-301.65"/>
 <polygon fill="black" stroke="black" points="875.47,-298.23 865.02,-299.93 874.25,-305.12 875.47,-298.23"/>
 <text xml:space="preserve" text-anchor="middle" x="1078.42" y="-322.7" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848827456 -->
+<!-- 5857090128 -->
 <g id="node18" class="node">
-<title>4848827456</title>
+<title>5857090128</title>
 <ellipse fill="none" stroke="black" cx="1265.96" cy="-283.5" rx="132.22" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1265.96" y="-278.45" font-family="Times,serif" font-size="14.00">Tuition fees up to date &lt;= 0.000</text>
 </g>
-<!-- 4848816592&#45;&gt;4848827456 -->
+<!-- 5849252480&#45;&gt;5857090128 -->
 <g id="edge17" class="edge">
-<title>4848816592&#45;&gt;4848827456</title>
+<title>5849252480&#45;&gt;5857090128</title>
 <path fill="none" stroke="black" d="M1265.96,-353.91C1265.96,-342.26 1265.96,-326.55 1265.96,-313.02"/>
 <polygon fill="black" stroke="black" points="1269.46,-313.36 1265.96,-303.36 1262.46,-313.36 1269.46,-313.36"/>
 <text xml:space="preserve" text-anchor="middle" x="1280.21" y="-322.7" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4847729952 -->
+<!-- 5856460272 -->
 <g id="node4" class="node">
-<title>4847729952</title>
+<title>5856460272</title>
 <ellipse fill="none" stroke="black" cx="380.96" cy="-195" rx="168.04" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="380.96" y="-189.95" font-family="Times,serif" font-size="14.00">Previous qualification (grade) &lt;= 140.000</text>
 </g>
-<!-- 4848814800&#45;&gt;4847729952 -->
+<!-- 5849709680&#45;&gt;5856460272 -->
 <g id="edge3" class="edge">
-<title>4848814800&#45;&gt;4847729952</title>
+<title>5849709680&#45;&gt;5856460272</title>
 <path fill="none" stroke="black" d="M705.14,-266.63C637.04,-251.8 535.41,-229.65 464.14,-214.13"/>
 <polygon fill="black" stroke="black" points="464.97,-210.72 454.46,-212.01 463.48,-217.56 464.97,-210.72"/>
 <text xml:space="preserve" text-anchor="middle" x="627.77" y="-234.2" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848824096 -->
+<!-- 5865448272 -->
 <g id="node11" class="node">
-<title>4848824096</title>
+<title>5865448272</title>
 <ellipse fill="none" stroke="black" cx="777.96" cy="-195" rx="183.91" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="777.96" y="-189.95" font-family="Times,serif" font-size="14.00">Curricular units 2nd sem (approved) &lt;= 0.000</text>
 </g>
-<!-- 4848814800&#45;&gt;4848824096 -->
+<!-- 5849709680&#45;&gt;5865448272 -->
 <g id="edge10" class="edge">
-<title>4848814800&#45;&gt;4848824096</title>
+<title>5849709680&#45;&gt;5865448272</title>
 <path fill="none" stroke="black" d="M777.96,-265.41C777.96,-253.76 777.96,-238.05 777.96,-224.52"/>
 <polygon fill="black" stroke="black" points="781.46,-224.86 777.96,-214.86 774.46,-224.86 781.46,-224.86"/>
 <text xml:space="preserve" text-anchor="middle" x="792.21" y="-234.2" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4847727712 -->
+<!-- 5849675920 -->
 <g id="node5" class="node">
-<title>4847727712</title>
+<title>5849675920</title>
 <ellipse fill="none" stroke="black" cx="120.96" cy="-106.5" rx="120.96" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="120.96" y="-101.45" font-family="Times,serif" font-size="14.00">Admission grade &lt;= 133.419</text>
 </g>
-<!-- 4847729952&#45;&gt;4847727712 -->
+<!-- 5856460272&#45;&gt;5849675920 -->
 <g id="edge4" class="edge">
-<title>4847729952&#45;&gt;4847727712</title>
+<title>5856460272&#45;&gt;5849675920</title>
 <path fill="none" stroke="black" d="M331.13,-177.42C287.95,-163.06 225.41,-142.25 179.78,-127.07"/>
 <polygon fill="black" stroke="black" points="180.89,-123.75 170.29,-123.91 178.68,-130.39 180.89,-123.75"/>
 <text xml:space="preserve" text-anchor="middle" x="286.99" y="-145.7" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4847723008 -->
+<!-- 5852429008 -->
 <g id="node8" class="node">
-<title>4847723008</title>
+<title>5852429008</title>
 <ellipse fill="none" stroke="black" cx="380.96" cy="-106.5" rx="120.96" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="380.96" y="-101.45" font-family="Times,serif" font-size="14.00">Admission grade &lt;= 172.680</text>
 </g>
-<!-- 4847729952&#45;&gt;4847723008 -->
+<!-- 5856460272&#45;&gt;5852429008 -->
 <g id="edge7" class="edge">
-<title>4847729952&#45;&gt;4847723008</title>
+<title>5856460272&#45;&gt;5852429008</title>
 <path fill="none" stroke="black" d="M380.96,-176.91C380.96,-165.26 380.96,-149.55 380.96,-136.02"/>
 <polygon fill="black" stroke="black" points="384.46,-136.36 380.96,-126.36 377.46,-136.36 384.46,-136.36"/>
 <text xml:space="preserve" text-anchor="middle" x="395.21" y="-145.7" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4847727488 -->
+<!-- 5855716288 -->
 <g id="node6" class="node">
-<title>4847727488</title>
+<title>5855716288</title>
 <ellipse fill="none" stroke="black" cx="65.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="65.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 0</text>
 </g>
-<!-- 4847727712&#45;&gt;4847727488 -->
+<!-- 5849675920&#45;&gt;5855716288 -->
 <g id="edge5" class="edge">
-<title>4847727712&#45;&gt;4847727488</title>
+<title>5849675920&#45;&gt;5855716288</title>
 <path fill="none" stroke="black" d="M110.09,-88.41C102.28,-76.13 91.61,-59.34 82.71,-45.35"/>
 <polygon fill="black" stroke="black" points="85.75,-43.6 77.43,-37.04 79.84,-47.35 85.75,-43.6"/>
 <text xml:space="preserve" text-anchor="middle" x="111.13" y="-57.2" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4847725696 -->
+<!-- 5855100304 -->
 <g id="node7" class="node">
-<title>4847725696</title>
+<title>5855100304</title>
 <ellipse fill="none" stroke="black" cx="175.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="175.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 1</text>
 </g>
-<!-- 4847727712&#45;&gt;4847725696 -->
+<!-- 5849675920&#45;&gt;5855100304 -->
 <g id="edge6" class="edge">
-<title>4847727712&#45;&gt;4847725696</title>
+<title>5849675920&#45;&gt;5855100304</title>
 <path fill="none" stroke="black" d="M131.82,-88.41C139.63,-76.13 150.31,-59.34 159.2,-45.35"/>
 <polygon fill="black" stroke="black" points="162.08,-47.35 164.49,-37.04 156.17,-43.6 162.08,-47.35"/>
 <text xml:space="preserve" text-anchor="middle" x="167.63" y="-57.2" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4847730512 -->
+<!-- 5856635056 -->
 <g id="node9" class="node">
-<title>4847730512</title>
+<title>5856635056</title>
 <ellipse fill="none" stroke="black" cx="353.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="353.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 2</text>
 </g>
-<!-- 4847723008&#45;&gt;4847730512 -->
+<!-- 5852429008&#45;&gt;5856635056 -->
 <g id="edge8" class="edge">
-<title>4847723008&#45;&gt;4847730512</title>
+<title>5852429008&#45;&gt;5856635056</title>
 <path fill="none" stroke="black" d="M375.62,-88.41C371.95,-76.64 366.98,-60.73 362.73,-47.11"/>
 <polygon fill="black" stroke="black" points="366.14,-46.3 359.82,-37.79 359.46,-48.38 366.14,-46.3"/>
 <text xml:space="preserve" text-anchor="middle" x="382.63" y="-57.2" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4847721664 -->
+<!-- 5856633840 -->
 <g id="node10" class="node">
-<title>4847721664</title>
+<title>5856633840</title>
 <ellipse fill="none" stroke="black" cx="463.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="463.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 0</text>
 </g>
-<!-- 4847723008&#45;&gt;4847721664 -->
+<!-- 5852429008&#45;&gt;5856633840 -->
 <g id="edge9" class="edge">
-<title>4847723008&#45;&gt;4847721664</title>
+<title>5852429008&#45;&gt;5856633840</title>
 <path fill="none" stroke="black" d="M397.36,-88.41C409.76,-75.49 426.95,-57.57 440.76,-43.18"/>
 <polygon fill="black" stroke="black" points="442.99,-45.91 447.39,-36.27 437.94,-41.06 442.99,-45.91"/>
 <text xml:space="preserve" text-anchor="middle" x="444.14" y="-57.2" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4847723120 -->
+<!-- 5856830032 -->
 <g id="node12" class="node">
-<title>4847723120</title>
+<title>5856830032</title>
 <ellipse fill="none" stroke="black" cx="696.96" cy="-106.5" rx="176.74" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="696.96" y="-101.45" font-family="Times,serif" font-size="14.00">Curricular units 1st sem (enrolled) &lt;= 7.000</text>
 </g>
-<!-- 4848824096&#45;&gt;4847723120 -->
+<!-- 5865448272&#45;&gt;5856830032 -->
 <g id="edge11" class="edge">
-<title>4848824096&#45;&gt;4847723120</title>
+<title>5865448272&#45;&gt;5856830032</title>
 <path fill="none" stroke="black" d="M761.95,-176.91C750.27,-164.43 734.23,-147.3 721.01,-133.18"/>
 <polygon fill="black" stroke="black" points="723.63,-130.86 714.24,-125.95 718.52,-135.65 723.63,-130.86"/>
 <text xml:space="preserve" text-anchor="middle" x="757.46" y="-145.7" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4847727600 -->
+<!-- 5865452304 -->
 <g id="node15" class="node">
-<title>4847727600</title>
+<title>5865452304</title>
 <ellipse fill="none" stroke="black" cx="1026.96" cy="-106.5" rx="134.78" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1026.96" y="-101.45" font-family="Times,serif" font-size="14.00">Mother&#39;s qualification &lt;= 19.805</text>
 </g>
-<!-- 4848824096&#45;&gt;4847727600 -->
+<!-- 5865448272&#45;&gt;5865452304 -->
 <g id="edge14" class="edge">
-<title>4848824096&#45;&gt;4847727600</title>
+<title>5865448272&#45;&gt;5865452304</title>
 <path fill="none" stroke="black" d="M826.26,-177.22C867.2,-163 926,-142.57 969.38,-127.5"/>
 <polygon fill="black" stroke="black" points="970.33,-130.88 978.62,-124.29 968.03,-124.27 970.33,-130.88"/>
 <text xml:space="preserve" text-anchor="middle" x="939.01" y="-145.7" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4847727936 -->
+<!-- 5856452656 -->
 <g id="node13" class="node">
-<title>4847727936</title>
+<title>5856452656</title>
 <ellipse fill="none" stroke="black" cx="613.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="613.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 0</text>
 </g>
-<!-- 4847723120&#45;&gt;4847727936 -->
+<!-- 5856830032&#45;&gt;5856452656 -->
 <g id="edge12" class="edge">
-<title>4847723120&#45;&gt;4847727936</title>
+<title>5856830032&#45;&gt;5856452656</title>
 <path fill="none" stroke="black" d="M680.56,-88.41C668.16,-75.49 650.97,-57.57 637.16,-43.18"/>
 <polygon fill="black" stroke="black" points="639.98,-41.06 630.53,-36.27 634.93,-45.91 639.98,-41.06"/>
 <text xml:space="preserve" text-anchor="middle" x="675.64" y="-57.2" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4847729056 -->
+<!-- 5856835664 -->
 <g id="node14" class="node">
-<title>4847729056</title>
+<title>5856835664</title>
 <ellipse fill="none" stroke="black" cx="723.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="723.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 1</text>
 </g>
-<!-- 4847723120&#45;&gt;4847729056 -->
+<!-- 5856830032&#45;&gt;5856835664 -->
 <g id="edge13" class="edge">
-<title>4847723120&#45;&gt;4847729056</title>
+<title>5856830032&#45;&gt;5856835664</title>
 <path fill="none" stroke="black" d="M702.29,-88.41C705.97,-76.64 710.93,-60.73 715.18,-47.11"/>
 <polygon fill="black" stroke="black" points="718.45,-48.38 718.09,-37.79 711.77,-46.3 718.45,-48.38"/>
 <text xml:space="preserve" text-anchor="middle" x="727.13" y="-57.2" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4847723456 -->
+<!-- 5865800720 -->
 <g id="node16" class="node">
-<title>4847723456</title>
+<title>5865800720</title>
 <ellipse fill="none" stroke="black" cx="926.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="926.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 0</text>
 </g>
-<!-- 4847727600&#45;&gt;4847723456 -->
+<!-- 5865452304&#45;&gt;5865800720 -->
 <g id="edge15" class="edge">
-<title>4847727600&#45;&gt;4847723456</title>
+<title>5865452304&#45;&gt;5865800720</title>
 <path fill="none" stroke="black" d="M1007.2,-88.41C991.88,-75.16 970.5,-56.67 953.66,-42.1"/>
 <polygon fill="black" stroke="black" points="956.32,-39.77 946.47,-35.88 951.74,-45.07 956.32,-39.77"/>
 <text xml:space="preserve" text-anchor="middle" x="998.66" y="-57.2" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4847727152 -->
+<!-- 5865805040 -->
 <g id="node17" class="node">
-<title>4847727152</title>
+<title>5865805040</title>
 <ellipse fill="none" stroke="black" cx="1036.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1036.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 0</text>
 </g>
-<!-- 4847727600&#45;&gt;4847727152 -->
+<!-- 5865452304&#45;&gt;5865805040 -->
 <g id="edge16" class="edge">
-<title>4847727600&#45;&gt;4847727152</title>
+<title>5865452304&#45;&gt;5865805040</title>
 <path fill="none" stroke="black" d="M1028.93,-88.41C1030.28,-76.76 1032.1,-61.05 1033.66,-47.52"/>
 <polygon fill="black" stroke="black" points="1037.11,-48.19 1034.78,-37.85 1030.15,-47.39 1037.11,-48.19"/>
 <text xml:space="preserve" text-anchor="middle" x="1047.1" y="-57.2" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4848826224 -->
+<!-- 5865744976 -->
 <g id="node19" class="node">
-<title>4848826224</title>
+<title>5865744976</title>
 <ellipse fill="none" stroke="black" cx="1223.96" cy="-195" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1223.96" y="-189.95" font-family="Times,serif" font-size="14.00">value = 0</text>
 </g>
-<!-- 4848827456&#45;&gt;4848826224 -->
+<!-- 5857090128&#45;&gt;5865744976 -->
 <g id="edge18" class="edge">
-<title>4848827456&#45;&gt;4848826224</title>
+<title>5857090128&#45;&gt;5865744976</title>
 <path fill="none" stroke="black" d="M1257.66,-265.41C1251.79,-253.33 1243.81,-236.88 1237.08,-223.03"/>
 <polygon fill="black" stroke="black" points="1240.42,-221.88 1232.9,-214.42 1234.12,-224.94 1240.42,-221.88"/>
 <text xml:space="preserve" text-anchor="middle" x="1261.47" y="-234.2" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848819840 -->
+<!-- 5846790608 -->
 <g id="node20" class="node">
-<title>4848819840</title>
+<title>5846790608</title>
 <ellipse fill="none" stroke="black" cx="1408.96" cy="-195" rx="120.45" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1408.96" y="-189.95" font-family="Times,serif" font-size="14.00">Age at enrollment &lt;= 22.000</text>
 </g>
-<!-- 4848827456&#45;&gt;4848819840 -->
+<!-- 5857090128&#45;&gt;5846790608 -->
 <g id="edge19" class="edge">
-<title>4848827456&#45;&gt;4848819840</title>
+<title>5857090128&#45;&gt;5846790608</title>
 <path fill="none" stroke="black" d="M1293.87,-265.62C1316.01,-252.22 1347.18,-233.37 1371.5,-218.66"/>
 <polygon fill="black" stroke="black" points="1373.08,-221.79 1379.82,-213.62 1369.45,-215.81 1373.08,-221.79"/>
 <text xml:space="preserve" text-anchor="middle" x="1364.52" y="-234.2" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4848827344 -->
+<!-- 5854517520 -->
 <g id="node21" class="node">
-<title>4848827344</title>
+<title>5854517520</title>
 <ellipse fill="none" stroke="black" cx="1267.96" cy="-106.5" rx="88.2" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1267.96" y="-101.45" font-family="Times,serif" font-size="14.00">Course &lt;= 9244.316</text>
 </g>
-<!-- 4848819840&#45;&gt;4848827344 -->
+<!-- 5846790608&#45;&gt;5854517520 -->
 <g id="edge20" class="edge">
-<title>4848819840&#45;&gt;4848827344</title>
+<title>5846790608&#45;&gt;5854517520</title>
 <path fill="none" stroke="black" d="M1381.44,-177.12C1359.46,-163.63 1328.47,-144.62 1304.43,-129.88"/>
 <polygon fill="black" stroke="black" points="1306.57,-127.08 1296.22,-124.84 1302.91,-133.05 1306.57,-127.08"/>
 <text xml:space="preserve" text-anchor="middle" x="1363.84" y="-145.7" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848815136 -->
+<!-- 5855238128 -->
 <g id="node24" class="node">
-<title>4848815136</title>
+<title>5855238128</title>
 <ellipse fill="none" stroke="black" cx="1497.96" cy="-106.5" rx="124.03" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1497.96" y="-101.45" font-family="Times,serif" font-size="14.00">Mother&#39;s occupation &lt;= 4.000</text>
 </g>
-<!-- 4848819840&#45;&gt;4848815136 -->
+<!-- 5846790608&#45;&gt;5855238128 -->
 <g id="edge23" class="edge">
-<title>4848819840&#45;&gt;4848815136</title>
+<title>5846790608&#45;&gt;5855238128</title>
 <path fill="none" stroke="black" d="M1426.54,-176.91C1439.58,-164.23 1457.57,-146.75 1472.23,-132.51"/>
 <polygon fill="black" stroke="black" points="1474.59,-135.09 1479.32,-125.61 1469.71,-130.07 1474.59,-135.09"/>
 <text xml:space="preserve" text-anchor="middle" x="1475.68" y="-145.7" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4848825664 -->
+<!-- 5865745744 -->
 <g id="node22" class="node">
-<title>4848825664</title>
+<title>5865745744</title>
 <ellipse fill="none" stroke="black" cx="1162.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1162.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 1</text>
 </g>
-<!-- 4848827344&#45;&gt;4848825664 -->
+<!-- 5854517520&#45;&gt;5865745744 -->
 <g id="edge21" class="edge">
-<title>4848827344&#45;&gt;4848825664</title>
+<title>5854517520&#45;&gt;5865745744</title>
 <path fill="none" stroke="black" d="M1247.46,-88.62C1231.3,-75.3 1208.6,-56.6 1190.79,-41.93"/>
 <polygon fill="black" stroke="black" points="1193.1,-39.3 1183.15,-35.64 1188.65,-44.7 1193.1,-39.3"/>
 <text xml:space="preserve" text-anchor="middle" x="1237.61" y="-57.2" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848821856 -->
+<!-- 5849167520 -->
 <g id="node23" class="node">
-<title>4848821856</title>
+<title>5849167520</title>
 <ellipse fill="none" stroke="black" cx="1272.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1272.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 0</text>
 </g>
-<!-- 4848827344&#45;&gt;4848821856 -->
+<!-- 5854517520&#45;&gt;5849167520 -->
 <g id="edge22" class="edge">
-<title>4848827344&#45;&gt;4848821856</title>
+<title>5854517520&#45;&gt;5849167520</title>
 <path fill="none" stroke="black" d="M1268.95,-88.41C1269.62,-76.76 1270.53,-61.05 1271.31,-47.52"/>
 <polygon fill="black" stroke="black" points="1274.78,-48.05 1271.87,-37.86 1267.8,-47.64 1274.78,-48.05"/>
 <text xml:space="preserve" text-anchor="middle" x="1285.16" y="-57.2" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4848826000 -->
+<!-- 5856444112 -->
 <g id="node25" class="node">
-<title>4848826000</title>
+<title>5856444112</title>
 <ellipse fill="none" stroke="black" cx="1407.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1407.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 0</text>
 </g>
-<!-- 4848815136&#45;&gt;4848826000 -->
+<!-- 5855238128&#45;&gt;5856444112 -->
 <g id="edge24" class="edge">
-<title>4848815136&#45;&gt;4848826000</title>
+<title>5855238128&#45;&gt;5856444112</title>
 <path fill="none" stroke="black" d="M1480.18,-88.41C1466.6,-75.37 1447.74,-57.24 1432.7,-42.78"/>
 <polygon fill="black" stroke="black" points="1435.51,-40.63 1425.88,-36.23 1430.66,-45.68 1435.51,-40.63"/>
 <text xml:space="preserve" text-anchor="middle" x="1473.77" y="-57.2" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848822416 -->
+<!-- 5856444272 -->
 <g id="node26" class="node">
-<title>4848822416</title>
+<title>5856444272</title>
 <ellipse fill="none" stroke="black" cx="1517.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1517.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 0</text>
 </g>
-<!-- 4848815136&#45;&gt;4848822416 -->
+<!-- 5855238128&#45;&gt;5856444272 -->
 <g id="edge25" class="edge">
-<title>4848815136&#45;&gt;4848822416</title>
+<title>5855238128&#45;&gt;5856444272</title>
 <path fill="none" stroke="black" d="M1501.91,-88.41C1504.6,-76.76 1508.24,-61.05 1511.36,-47.52"/>
 <polygon fill="black" stroke="black" points="1514.76,-48.36 1513.6,-37.82 1507.94,-46.78 1514.76,-48.36"/>
 <text xml:space="preserve" text-anchor="middle" x="1524" y="-57.2" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4848823312 -->
+<!-- 5848301056 -->
 <g id="node28" class="node">
-<title>4848823312</title>
+<title>5848301056</title>
 <ellipse fill="none" stroke="black" cx="2258.96" cy="-283.5" rx="179.82" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2258.96" y="-278.45" font-family="Times,serif" font-size="14.00">Curricular units 2nd sem (enrolled) &lt;= 6.000</text>
 </g>
-<!-- 4848820288&#45;&gt;4848823312 -->
+<!-- 5848295008&#45;&gt;5848301056 -->
 <g id="edge27" class="edge">
-<title>4848820288&#45;&gt;4848823312</title>
+<title>5848295008&#45;&gt;5848301056</title>
 <path fill="none" stroke="black" d="M2258.96,-353.91C2258.96,-342.26 2258.96,-326.55 2258.96,-313.02"/>
 <polygon fill="black" stroke="black" points="2262.46,-313.36 2258.96,-303.36 2255.46,-313.36 2262.46,-313.36"/>
 <text xml:space="preserve" text-anchor="middle" x="2271.71" y="-322.7" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848814352 -->
+<!-- 5848297472 -->
 <g id="node41" class="node">
-<title>4848814352</title>
+<title>5848297472</title>
 <ellipse fill="none" stroke="black" cx="2911.96" cy="-283.5" rx="171.63" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2911.96" y="-278.45" font-family="Times,serif" font-size="14.00">Curricular units 1st sem (grade) &lt;= 12.400</text>
 </g>
-<!-- 4848820288&#45;&gt;4848814352 -->
+<!-- 5848295008&#45;&gt;5848297472 -->
 <g id="edge40" class="edge">
-<title>4848820288&#45;&gt;4848814352</title>
+<title>5848295008&#45;&gt;5848297472</title>
 <path fill="none" stroke="black" d="M2365.33,-356.91C2483.96,-341.2 2675.16,-315.87 2797.12,-299.71"/>
 <polygon fill="black" stroke="black" points="2797.38,-303.21 2806.83,-298.43 2796.46,-296.27 2797.38,-303.21"/>
 <text xml:space="preserve" text-anchor="middle" x="2658.2" y="-322.7" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4848816704 -->
+<!-- 5848533264 -->
 <g id="node29" class="node">
-<title>4848816704</title>
+<title>5848533264</title>
 <ellipse fill="none" stroke="black" cx="2084.96" cy="-195" rx="132.22" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2084.96" y="-189.95" font-family="Times,serif" font-size="14.00">Tuition fees up to date &lt;= 0.000</text>
 </g>
-<!-- 4848823312&#45;&gt;4848816704 -->
+<!-- 5848301056&#45;&gt;5848533264 -->
 <g id="edge28" class="edge">
-<title>4848823312&#45;&gt;4848816704</title>
+<title>5848301056&#45;&gt;5848533264</title>
 <path fill="none" stroke="black" d="M2224.58,-265.41C2197.12,-251.76 2158.44,-232.53 2128.76,-217.78"/>
 <polygon fill="black" stroke="black" points="2130.54,-214.75 2120.03,-213.43 2127.42,-221.02 2130.54,-214.75"/>
 <text xml:space="preserve" text-anchor="middle" x="2200.29" y="-234.2" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848819168 -->
+<!-- 5846727632 -->
 <g id="node36" class="node">
-<title>4848819168</title>
+<title>5846727632</title>
 <ellipse fill="none" stroke="black" cx="2424.96" cy="-195" rx="176.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2424.96" y="-189.95" font-family="Times,serif" font-size="14.00">Curricular units 1st sem (credited) &lt;= 0.000</text>
 </g>
-<!-- 4848823312&#45;&gt;4848819168 -->
+<!-- 5848301056&#45;&gt;5846727632 -->
 <g id="edge35" class="edge">
-<title>4848823312&#45;&gt;4848819168</title>
+<title>5848301056&#45;&gt;5846727632</title>
 <path fill="none" stroke="black" d="M2291.75,-265.41C2317.67,-251.9 2354.05,-232.95 2382.25,-218.26"/>
 <polygon fill="black" stroke="black" points="2383.64,-221.48 2390.89,-213.75 2380.4,-215.27 2383.64,-221.48"/>
 <text xml:space="preserve" text-anchor="middle" x="2371.08" y="-234.2" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4848812112 -->
+<!-- 5848532704 -->
 <g id="node30" class="node">
-<title>4848812112</title>
+<title>5848532704</title>
 <ellipse fill="none" stroke="black" cx="1757.96" cy="-106.5" rx="117.89" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1757.96" y="-101.45" font-family="Times,serif" font-size="14.00">Scholarship holder &lt;= 0.000</text>
 </g>
-<!-- 4848816704&#45;&gt;4848812112 -->
+<!-- 5848533264&#45;&gt;5848532704 -->
 <g id="edge29" class="edge">
-<title>4848816704&#45;&gt;4848812112</title>
+<title>5848533264&#45;&gt;5848532704</title>
 <path fill="none" stroke="black" d="M2026.12,-178.44C1969.98,-163.58 1885.43,-141.22 1826.32,-125.58"/>
 <polygon fill="black" stroke="black" points="1827.25,-122.21 1816.69,-123.04 1825.46,-128.98 1827.25,-122.21"/>
 <text xml:space="preserve" text-anchor="middle" x="1963.5" y="-145.7" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848818944 -->
+<!-- 5848533824 -->
 <g id="node33" class="node">
-<title>4848818944</title>
+<title>5848533824</title>
 <ellipse fill="none" stroke="black" cx="2084.96" cy="-106.5" rx="191.59" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2084.96" y="-101.45" font-family="Times,serif" font-size="14.00">Curricular units 2nd sem (evaluations) &lt;= 6.000</text>
 </g>
-<!-- 4848816704&#45;&gt;4848818944 -->
+<!-- 5848533264&#45;&gt;5848533824 -->
 <g id="edge32" class="edge">
-<title>4848816704&#45;&gt;4848818944</title>
+<title>5848533264&#45;&gt;5848533824</title>
 <path fill="none" stroke="black" d="M2084.96,-176.91C2084.96,-165.26 2084.96,-149.55 2084.96,-136.02"/>
 <polygon fill="black" stroke="black" points="2088.46,-136.36 2084.96,-126.36 2081.46,-136.36 2088.46,-136.36"/>
 <text xml:space="preserve" text-anchor="middle" x="2099.21" y="-145.7" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4848821744 -->
+<!-- 5849252816 -->
 <g id="node31" class="node">
-<title>4848821744</title>
+<title>5849252816</title>
 <ellipse fill="none" stroke="black" cx="1702.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1702.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 0</text>
 </g>
-<!-- 4848812112&#45;&gt;4848821744 -->
+<!-- 5848532704&#45;&gt;5849252816 -->
 <g id="edge30" class="edge">
-<title>4848812112&#45;&gt;4848821744</title>
+<title>5848532704&#45;&gt;5849252816</title>
 <path fill="none" stroke="black" d="M1747.09,-88.41C1739.28,-76.13 1728.61,-59.34 1719.71,-45.35"/>
 <polygon fill="black" stroke="black" points="1722.75,-43.6 1714.43,-37.04 1716.84,-47.35 1722.75,-43.6"/>
 <text xml:space="preserve" text-anchor="middle" x="1748.13" y="-57.2" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848816480 -->
+<!-- 5848532592 -->
 <g id="node32" class="node">
-<title>4848816480</title>
+<title>5848532592</title>
 <ellipse fill="none" stroke="black" cx="1812.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1812.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 1</text>
 </g>
-<!-- 4848812112&#45;&gt;4848816480 -->
+<!-- 5848532704&#45;&gt;5848532592 -->
 <g id="edge31" class="edge">
-<title>4848812112&#45;&gt;4848816480</title>
+<title>5848532704&#45;&gt;5848532592</title>
 <path fill="none" stroke="black" d="M1768.82,-88.41C1776.63,-76.13 1787.31,-59.34 1796.2,-45.35"/>
 <polygon fill="black" stroke="black" points="1799.08,-47.35 1801.49,-37.04 1793.17,-43.6 1799.08,-47.35"/>
 <text xml:space="preserve" text-anchor="middle" x="1804.63" y="-57.2" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4848817600 -->
+<!-- 5848546704 -->
 <g id="node34" class="node">
-<title>4848817600</title>
+<title>5848546704</title>
 <ellipse fill="none" stroke="black" cx="2029.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2029.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 2</text>
 </g>
-<!-- 4848818944&#45;&gt;4848817600 -->
+<!-- 5848533824&#45;&gt;5848546704 -->
 <g id="edge33" class="edge">
-<title>4848818944&#45;&gt;4848817600</title>
+<title>5848533824&#45;&gt;5848546704</title>
 <path fill="none" stroke="black" d="M2074.09,-88.41C2066.28,-76.13 2055.61,-59.34 2046.71,-45.35"/>
 <polygon fill="black" stroke="black" points="2049.75,-43.6 2041.43,-37.04 2043.84,-47.35 2049.75,-43.6"/>
 <text xml:space="preserve" text-anchor="middle" x="2075.13" y="-57.2" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848822192 -->
+<!-- 5848538976 -->
 <g id="node35" class="node">
-<title>4848822192</title>
+<title>5848538976</title>
 <ellipse fill="none" stroke="black" cx="2139.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2139.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 2</text>
 </g>
-<!-- 4848818944&#45;&gt;4848822192 -->
+<!-- 5848533824&#45;&gt;5848538976 -->
 <g id="edge34" class="edge">
-<title>4848818944&#45;&gt;4848822192</title>
+<title>5848533824&#45;&gt;5848538976</title>
 <path fill="none" stroke="black" d="M2095.82,-88.41C2103.63,-76.13 2114.31,-59.34 2123.2,-45.35"/>
 <polygon fill="black" stroke="black" points="2126.08,-47.35 2128.49,-37.04 2120.17,-43.6 2126.08,-47.35"/>
 <text xml:space="preserve" text-anchor="middle" x="2131.63" y="-57.2" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4848815920 -->
+<!-- 5846726400 -->
 <g id="node37" class="node">
-<title>4848815920</title>
+<title>5846726400</title>
 <ellipse fill="none" stroke="black" cx="2424.96" cy="-106.5" rx="130.17" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2424.96" y="-101.45" font-family="Times,serif" font-size="14.00">Mother&#39;s qualification &lt;= 3.126</text>
 </g>
-<!-- 4848819168&#45;&gt;4848815920 -->
+<!-- 5846727632&#45;&gt;5846726400 -->
 <g id="edge36" class="edge">
-<title>4848819168&#45;&gt;4848815920</title>
+<title>5846727632&#45;&gt;5846726400</title>
 <path fill="none" stroke="black" d="M2424.96,-176.91C2424.96,-165.26 2424.96,-149.55 2424.96,-136.02"/>
 <polygon fill="black" stroke="black" points="2428.46,-136.36 2424.96,-126.36 2421.46,-136.36 2428.46,-136.36"/>
 <text xml:space="preserve" text-anchor="middle" x="2437.71" y="-145.7" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848818384 -->
+<!-- 5846728416 -->
 <g id="node40" class="node">
-<title>4848818384</title>
+<title>5846728416</title>
 <ellipse fill="none" stroke="black" cx="2618.96" cy="-106.5" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2618.96" y="-101.45" font-family="Times,serif" font-size="14.00">value = 0</text>
 </g>
-<!-- 4848819168&#45;&gt;4848818384 -->
+<!-- 5846727632&#45;&gt;5846728416 -->
 <g id="edge39" class="edge">
-<title>4848819168&#45;&gt;4848818384</title>
+<title>5846727632&#45;&gt;5846728416</title>
 <path fill="none" stroke="black" d="M2462.82,-177.12C2496.26,-162.21 2544.84,-140.55 2578.91,-125.35"/>
 <polygon fill="black" stroke="black" points="2580.34,-128.55 2588.04,-121.28 2577.49,-122.16 2580.34,-128.55"/>
 <text xml:space="preserve" text-anchor="middle" x="2553.58" y="-145.7" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4848816256 -->
+<!-- 5848534272 -->
 <g id="node38" class="node">
-<title>4848816256</title>
+<title>5848534272</title>
 <ellipse fill="none" stroke="black" cx="2369.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2369.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 1</text>
 </g>
-<!-- 4848815920&#45;&gt;4848816256 -->
+<!-- 5846726400&#45;&gt;5848534272 -->
 <g id="edge37" class="edge">
-<title>4848815920&#45;&gt;4848816256</title>
+<title>5846726400&#45;&gt;5848534272</title>
 <path fill="none" stroke="black" d="M2414.09,-88.41C2406.28,-76.13 2395.61,-59.34 2386.71,-45.35"/>
 <polygon fill="black" stroke="black" points="2389.75,-43.6 2381.43,-37.04 2383.84,-47.35 2389.75,-43.6"/>
 <text xml:space="preserve" text-anchor="middle" x="2415.13" y="-57.2" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848818832 -->
+<!-- 5848545248 -->
 <g id="node39" class="node">
-<title>4848818832</title>
+<title>5848545248</title>
 <ellipse fill="none" stroke="black" cx="2479.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2479.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 0</text>
 </g>
-<!-- 4848815920&#45;&gt;4848818832 -->
+<!-- 5846726400&#45;&gt;5848545248 -->
 <g id="edge38" class="edge">
-<title>4848815920&#45;&gt;4848818832</title>
+<title>5846726400&#45;&gt;5848545248</title>
 <path fill="none" stroke="black" d="M2435.82,-88.41C2443.63,-76.13 2454.31,-59.34 2463.2,-45.35"/>
 <polygon fill="black" stroke="black" points="2466.08,-47.35 2468.49,-37.04 2460.17,-43.6 2466.08,-47.35"/>
 <text xml:space="preserve" text-anchor="middle" x="2471.63" y="-57.2" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4848818048 -->
+<!-- 5848293552 -->
 <g id="node42" class="node">
-<title>4848818048</title>
+<title>5848293552</title>
 <ellipse fill="none" stroke="black" cx="2911.96" cy="-195" rx="196.19" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2911.96" y="-189.95" font-family="Times,serif" font-size="14.00">Curricular units 2nd sem (evaluations) &lt;= 16.000</text>
 </g>
-<!-- 4848814352&#45;&gt;4848818048 -->
+<!-- 5848297472&#45;&gt;5848293552 -->
 <g id="edge41" class="edge">
-<title>4848814352&#45;&gt;4848818048</title>
+<title>5848297472&#45;&gt;5848293552</title>
 <path fill="none" stroke="black" d="M2911.96,-265.41C2911.96,-253.76 2911.96,-238.05 2911.96,-224.52"/>
 <polygon fill="black" stroke="black" points="2915.46,-224.86 2911.96,-214.86 2908.46,-224.86 2915.46,-224.86"/>
 <text xml:space="preserve" text-anchor="middle" x="2924.71" y="-234.2" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848822528 -->
+<!-- 5848290416 -->
 <g id="node49" class="node">
-<title>4848822528</title>
+<title>5848290416</title>
 <ellipse fill="none" stroke="black" cx="3548.96" cy="-195" rx="120.96" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3548.96" y="-189.95" font-family="Times,serif" font-size="14.00">Admission grade &lt;= 121.800</text>
 </g>
-<!-- 4848814352&#45;&gt;4848822528 -->
+<!-- 5848297472&#45;&gt;5848290416 -->
 <g id="edge48" class="edge">
-<title>4848814352&#45;&gt;4848822528</title>
+<title>5848297472&#45;&gt;5848290416</title>
 <path fill="none" stroke="black" d="M3013.95,-268.65C3134.14,-252.33 3332.45,-225.4 3450.9,-209.32"/>
 <polygon fill="black" stroke="black" points="3451.17,-212.81 3460.61,-208 3450.23,-205.87 3451.17,-212.81"/>
 <text xml:space="preserve" text-anchor="middle" x="3301.76" y="-234.2" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4848821408 -->
+<!-- 5848294112 -->
 <g id="node43" class="node">
-<title>4848821408</title>
+<title>5848294112</title>
 <ellipse fill="none" stroke="black" cx="2814.96" cy="-106.5" rx="132.22" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2814.96" y="-101.45" font-family="Times,serif" font-size="14.00">Tuition fees up to date &lt;= 0.700</text>
 </g>
-<!-- 4848818048&#45;&gt;4848821408 -->
+<!-- 5848293552&#45;&gt;5848294112 -->
 <g id="edge42" class="edge">
-<title>4848818048&#45;&gt;4848821408</title>
+<title>5848293552&#45;&gt;5848294112</title>
 <path fill="none" stroke="black" d="M2892.79,-176.91C2878.44,-164.12 2858.61,-146.43 2842.55,-132.11"/>
 <polygon fill="black" stroke="black" points="2845,-129.6 2835.21,-125.56 2840.35,-134.83 2845,-129.6"/>
 <text xml:space="preserve" text-anchor="middle" x="2884.9" y="-145.7" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848813120 -->
+<!-- 5848295232 -->
 <g id="node46" class="node">
-<title>4848813120</title>
+<title>5848295232</title>
 <ellipse fill="none" stroke="black" cx="3153.96" cy="-106.5" rx="188.52" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3153.96" y="-101.45" font-family="Times,serif" font-size="14.00">Curricular units 2nd sem (approved) &lt;= 11.139</text>
 </g>
-<!-- 4848818048&#45;&gt;4848813120 -->
+<!-- 5848293552&#45;&gt;5848295232 -->
 <g id="edge45" class="edge">
-<title>4848818048&#45;&gt;4848813120</title>
+<title>5848293552&#45;&gt;5848295232</title>
 <path fill="none" stroke="black" d="M2959.19,-177.12C2998.42,-163.1 3054.37,-143.1 3096.25,-128.13"/>
 <polygon fill="black" stroke="black" points="3097.18,-131.51 3105.42,-124.85 3094.82,-124.92 3097.18,-131.51"/>
 <text xml:space="preserve" text-anchor="middle" x="3068.88" y="-145.7" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4848821632 -->
+<!-- 5848287056 -->
 <g id="node44" class="node">
-<title>4848821632</title>
+<title>5848287056</title>
 <ellipse fill="none" stroke="black" cx="2759.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2759.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 0</text>
 </g>
-<!-- 4848821408&#45;&gt;4848821632 -->
+<!-- 5848294112&#45;&gt;5848287056 -->
 <g id="edge43" class="edge">
-<title>4848821408&#45;&gt;4848821632</title>
+<title>5848294112&#45;&gt;5848287056</title>
 <path fill="none" stroke="black" d="M2804.09,-88.41C2796.28,-76.13 2785.61,-59.34 2776.71,-45.35"/>
 <polygon fill="black" stroke="black" points="2779.75,-43.6 2771.43,-37.04 2773.84,-47.35 2779.75,-43.6"/>
 <text xml:space="preserve" text-anchor="middle" x="2805.13" y="-57.2" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848819504 -->
+<!-- 5848285488 -->
 <g id="node45" class="node">
-<title>4848819504</title>
+<title>5848285488</title>
 <ellipse fill="none" stroke="black" cx="2869.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2869.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 2</text>
 </g>
-<!-- 4848821408&#45;&gt;4848819504 -->
+<!-- 5848294112&#45;&gt;5848285488 -->
 <g id="edge44" class="edge">
-<title>4848821408&#45;&gt;4848819504</title>
+<title>5848294112&#45;&gt;5848285488</title>
 <path fill="none" stroke="black" d="M2825.82,-88.41C2833.63,-76.13 2844.31,-59.34 2853.2,-45.35"/>
 <polygon fill="black" stroke="black" points="2856.08,-47.35 2858.49,-37.04 2850.17,-43.6 2856.08,-47.35"/>
 <text xml:space="preserve" text-anchor="middle" x="2861.63" y="-57.2" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4848818160 -->
+<!-- 5848295904 -->
 <g id="node47" class="node">
-<title>4848818160</title>
+<title>5848295904</title>
 <ellipse fill="none" stroke="black" cx="3098.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3098.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 1</text>
 </g>
-<!-- 4848813120&#45;&gt;4848818160 -->
+<!-- 5848295232&#45;&gt;5848295904 -->
 <g id="edge46" class="edge">
-<title>4848813120&#45;&gt;4848818160</title>
+<title>5848295232&#45;&gt;5848295904</title>
 <path fill="none" stroke="black" d="M3143.09,-88.41C3135.28,-76.13 3124.61,-59.34 3115.71,-45.35"/>
 <polygon fill="black" stroke="black" points="3118.75,-43.6 3110.43,-37.04 3112.84,-47.35 3118.75,-43.6"/>
 <text xml:space="preserve" text-anchor="middle" x="3144.13" y="-57.2" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848821072 -->
+<!-- 5848297024 -->
 <g id="node48" class="node">
-<title>4848821072</title>
+<title>5848297024</title>
 <ellipse fill="none" stroke="black" cx="3208.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3208.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 0</text>
 </g>
-<!-- 4848813120&#45;&gt;4848821072 -->
+<!-- 5848295232&#45;&gt;5848297024 -->
 <g id="edge47" class="edge">
-<title>4848813120&#45;&gt;4848821072</title>
+<title>5848295232&#45;&gt;5848297024</title>
 <path fill="none" stroke="black" d="M3164.82,-88.41C3172.63,-76.13 3183.31,-59.34 3192.2,-45.35"/>
 <polygon fill="black" stroke="black" points="3195.08,-47.35 3197.49,-37.04 3189.17,-43.6 3195.08,-47.35"/>
 <text xml:space="preserve" text-anchor="middle" x="3200.63" y="-57.2" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4848813456 -->
+<!-- 5848288624 -->
 <g id="node50" class="node">
-<title>4848813456</title>
+<title>5848288624</title>
 <ellipse fill="none" stroke="black" cx="3548.96" cy="-106.5" rx="188.52" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3548.96" y="-101.45" font-family="Times,serif" font-size="14.00">Curricular units 1st sem (evaluations) &lt;= 8.000</text>
 </g>
-<!-- 4848822528&#45;&gt;4848813456 -->
+<!-- 5848290416&#45;&gt;5848288624 -->
 <g id="edge49" class="edge">
-<title>4848822528&#45;&gt;4848813456</title>
+<title>5848290416&#45;&gt;5848288624</title>
 <path fill="none" stroke="black" d="M3548.96,-176.91C3548.96,-165.26 3548.96,-149.55 3548.96,-136.02"/>
 <polygon fill="black" stroke="black" points="3552.46,-136.36 3548.96,-126.36 3545.46,-136.36 3552.46,-136.36"/>
 <text xml:space="preserve" text-anchor="middle" x="3561.71" y="-145.7" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848827232 -->
+<!-- 5848288960 -->
 <g id="node53" class="node">
-<title>4848827232</title>
+<title>5848288960</title>
 <ellipse fill="none" stroke="black" cx="3899.96" cy="-106.5" rx="143.99" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3899.96" y="-101.45" font-family="Times,serif" font-size="14.00">Educational special needs &lt;= 0.000</text>
 </g>
-<!-- 4848822528&#45;&gt;4848827232 -->
+<!-- 5848290416&#45;&gt;5848288960 -->
 <g id="edge52" class="edge">
-<title>4848822528&#45;&gt;4848827232</title>
+<title>5848290416&#45;&gt;5848288960</title>
 <path fill="none" stroke="black" d="M3609.7,-179.03C3669.7,-164.24 3761.57,-141.6 3825.84,-125.76"/>
 <polygon fill="black" stroke="black" points="3826.37,-129.24 3835.24,-123.45 3824.69,-122.44 3826.37,-129.24"/>
 <text xml:space="preserve" text-anchor="middle" x="3770.15" y="-145.7" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4848819616 -->
+<!-- 5848294448 -->
 <g id="node51" class="node">
-<title>4848819616</title>
+<title>5848294448</title>
 <ellipse fill="none" stroke="black" cx="3493.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3493.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 2</text>
 </g>
-<!-- 4848813456&#45;&gt;4848819616 -->
+<!-- 5848288624&#45;&gt;5848294448 -->
 <g id="edge50" class="edge">
-<title>4848813456&#45;&gt;4848819616</title>
+<title>5848288624&#45;&gt;5848294448</title>
 <path fill="none" stroke="black" d="M3538.09,-88.41C3530.28,-76.13 3519.61,-59.34 3510.71,-45.35"/>
 <polygon fill="black" stroke="black" points="3513.75,-43.6 3505.43,-37.04 3507.84,-47.35 3513.75,-43.6"/>
 <text xml:space="preserve" text-anchor="middle" x="3539.13" y="-57.2" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848821296 -->
+<!-- 5848300048 -->
 <g id="node52" class="node">
-<title>4848821296</title>
+<title>5848300048</title>
 <ellipse fill="none" stroke="black" cx="3603.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3603.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 2</text>
 </g>
-<!-- 4848813456&#45;&gt;4848821296 -->
+<!-- 5848288624&#45;&gt;5848300048 -->
 <g id="edge51" class="edge">
-<title>4848813456&#45;&gt;4848821296</title>
+<title>5848288624&#45;&gt;5848300048</title>
 <path fill="none" stroke="black" d="M3559.82,-88.41C3567.63,-76.13 3578.31,-59.34 3587.2,-45.35"/>
 <polygon fill="black" stroke="black" points="3590.08,-47.35 3592.49,-37.04 3584.17,-43.6 3590.08,-47.35"/>
 <text xml:space="preserve" text-anchor="middle" x="3595.63" y="-57.2" font-family="Times,serif" font-size="14.00">False</text>
 </g>
-<!-- 4848822976 -->
+<!-- 5848285712 -->
 <g id="node54" class="node">
-<title>4848822976</title>
+<title>5848285712</title>
 <ellipse fill="none" stroke="black" cx="3844.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3844.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 2</text>
 </g>
-<!-- 4848827232&#45;&gt;4848822976 -->
+<!-- 5848288960&#45;&gt;5848285712 -->
 <g id="edge53" class="edge">
-<title>4848827232&#45;&gt;4848822976</title>
+<title>5848288960&#45;&gt;5848285712</title>
 <path fill="none" stroke="black" d="M3889.09,-88.41C3881.28,-76.13 3870.61,-59.34 3861.71,-45.35"/>
 <polygon fill="black" stroke="black" points="3864.75,-43.6 3856.43,-37.04 3858.84,-47.35 3864.75,-43.6"/>
 <text xml:space="preserve" text-anchor="middle" x="3890.13" y="-57.2" font-family="Times,serif" font-size="14.00">True</text>
 </g>
-<!-- 4848812784 -->
+<!-- 5848295456 -->
 <g id="node55" class="node">
-<title>4848812784</title>
+<title>5848295456</title>
 <ellipse fill="none" stroke="black" cx="3954.96" cy="-18" rx="46.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3954.96" y="-12.95" font-family="Times,serif" font-size="14.00">value = 2</text>
 </g>
-<!-- 4848827232&#45;&gt;4848812784 -->
+<!-- 5848288960&#45;&gt;5848295456 -->
 <g id="edge54" class="edge">
-<title>4848827232&#45;&gt;4848812784</title>
+<title>5848288960&#45;&gt;5848295456</title>
 <path fill="none" stroke="black" d="M3910.82,-88.41C3918.63,-76.13 3929.31,-59.34 3938.2,-45.35"/>
 <polygon fill="black" stroke="black" points="3941.08,-47.35 3943.49,-37.04 3935.17,-43.6 3941.08,-47.35"/>
 <text xml:space="preserve" text-anchor="middle" x="3946.63" y="-57.2" font-family="Times,serif" font-size="14.00">False</text>

@@ -1,6 +1,6 @@
 import numpy as np
 from sklearn.base import BaseEstimator
-from sklearn.tree import DecisionTreeClassifier, DecisionTreeRegressor
+from sklearn.tree import DecisionTreeRegressor
 
 
 class MyGradientBoosting(BaseEstimator):
@@ -13,66 +13,71 @@ class MyGradientBoosting(BaseEstimator):
         self.task = task
         self.trees = []
         self.init_prediction = None
+        self.K = None
 
-    def _sigmoid(self, x):
-        return 1 / (1 + np.exp(-x))
+    def _softmax(self, F):
+        F = F - np.max(F, axis=1, keepdims=True)
+        exp_F = np.exp(F)
+        return exp_F / np.sum(exp_F, axis=1, keepdims=True)
 
     def fit(self, X, y):
+        n_samples = X.shape[0]
         self.trees = []
 
         if self.task == "regression":
             self.init_prediction = np.mean(y)
-            y_pred = np.full(len(y), self.init_prediction)
+            F = np.full(n_samples, self.init_prediction)
+
+            for _ in range(self.n_estimators):
+                residual = y - F
+                tree = DecisionTreeRegressor(max_depth=self.max_depth)
+                tree.fit(X, residual)
+                F += self.learning_rate * tree.predict(X)
+                self.trees.append(tree)
 
         elif self.task == "classification":
-            p = np.clip(np.mean(y), 1e-5, 1 - 1e-5)
-            self.init_prediction = np.log(p / (1 - p))
-            y_pred = np.full(len(y), self.init_prediction)
+            self.K = int(np.max(y) + 1)
+            Y = np.zeros((n_samples, self.K))
+            Y[np.arange(n_samples), y.astype(int)] = 1
 
-        for _ in range(self.n_estimators):
+            class_prior = np.mean(Y, axis=0)
+            self.init_prediction = np.log(class_prior + 1e-12)
+            F = np.tile(self.init_prediction, (n_samples, 1))
 
-            if self.task == "regression":
-                residuals = y - y_pred
+            for _ in range(self.n_estimators):
+                P = self._softmax(F)
+                gradient = Y - P
 
-            elif self.task == "classification":
-                p = self._sigmoid(y_pred)
-                residuals = y - p
-
-            if self.task == "regression":
-                tree = DecisionTreeRegressor(max_depth=self.max_depth)
-            elif self.task == "classification":
-                tree = DecisionTreeClassifier(max_depth=self.max_depth)
-
-            tree.fit(X, residuals)
-
-            update = tree.predict(X)
-            y_pred += self.learning_rate * update
-
-            self.trees.append(tree)
+                current_iter_trees = []
+                for k in range(self.K):
+                    tree = DecisionTreeRegressor(max_depth=self.max_depth)
+                    tree.fit(X, gradient[:, k])
+                    F[:, k] += self.learning_rate * tree.predict(X)
+                    current_iter_trees.append(tree)
+                self.trees.append(current_iter_trees)
 
         return self
 
-    def predict(self, X):
-        y_pred = np.full(X.shape[0], self.init_prediction)
-
-        for tree in self.trees:
-            y_pred += self.learning_rate * tree.predict(X)
-
-        if self.task == "regression":
-            return y_pred
-
-        elif self.task == "classification":
-            probs = self._sigmoid(y_pred)
-            return (probs >= 0.5).astype(int)
-
     def predict_proba(self, X):
         if self.task != "classification":
-            raise ValueError("Only for classification")
+            raise ValueError("predict_proba available only for classification")
 
-        y_pred = np.full(X.shape[0], self.init_prediction)
+        n_samples = X.shape[0]
+        F = np.tile(self.init_prediction, (n_samples, 1))
 
-        for tree in self.trees:
-            y_pred += self.learning_rate * tree.predict(X)
+        for m in range(self.n_estimators):
+            for k in range(self.K):
+                F[:, k] += self.learning_rate * self.trees[m][k].predict(X)
+        return self._softmax(F)
 
-        probs = self._sigmoid(y_pred)
-        return np.vstack([1 - probs, probs]).T
+    def predict(self, X):
+        n_samples = X.shape[0]
+
+        if self.task == "regression":
+            F = np.full(n_samples, self.init_prediction)
+            for tree in self.trees:
+                F += self.learning_rate * tree.predict(X)
+            return F
+
+        else:
+            return np.argmax(self.predict_proba(X), axis=1)
