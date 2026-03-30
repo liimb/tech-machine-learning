@@ -13,3 +13,5 @@ imblearn
 catboost
 xgboost
 lightgbm
+graphviz
+pycaret
