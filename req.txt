@@ -9,6 +9,11 @@ xgboost
 lightgbm
 catboost
 optuna
+hyperopt
+tensorflow
+pydot
+keras-tuner
+ray[tune]
 statsmodels
 imbalanced-learn
 
@@ -18,3 +23,5 @@ requests
 graphviz
 
 umap-learn
+
+
