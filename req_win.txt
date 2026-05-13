@@ -1,0 +1,40 @@
+# Фундамент (Фиксируем NumPy, чтобы не улетел на 2.0)
+numpy>=1.26.0,<2.0.0
+pandas
+scipy
+scikit-learn
+statsmodels
+imbalanced-learn
+
+# Визуализация
+matplotlib
+seaborn
+graphviz
+pydot
+
+# Классический ML
+xgboost
+lightgbm
+catboost
+umap-learn
+
+# Оптимизация гиперпараметров
+optuna
+hyperopt
+
+# Deep Learning (Специфично для Mac)
+tensorflow==2.16.2
+tensorboard
+keras-tuner
+ray[tune]
+
+# Виджеты и UI (Для tqdm и прогресс-баров)
+ipywidgets
+widgetsnbextension
+tqdm
+
+# Парсинг
+beautifulsoup4
+requests
+
+setuptools<70.0.0
