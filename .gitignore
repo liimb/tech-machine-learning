@@ -1,5 +1,6 @@
 .DS_Store
 
+keras_tuner_dir/
 catboost_info/
 
 # Byte-compiled / optimized / DLL files
