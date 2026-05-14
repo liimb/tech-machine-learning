@@ -2,6 +2,8 @@
 
 keras_tuner_dir/
 catboost_info/
+caltech-101/
+data3/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

@@ -1,0 +1,249 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{pmifi}[2026.01.01 GOST Style Package]
+
+% ========== ОСНОВНЫЕ НАСТРОЙКИ ==========
+
+% Кодировка и язык
+\usepackage[utf8]{inputenc}
+\usepackage[T1,T2A]{fontenc}
+\usepackage[english,russian]{babel}
+\usepackage{cmap}
+
+\usepackage{tempora}
+
+% ========== ПОЛЯ ПО ГОСТ ==========
+\usepackage[left=30mm,right=15mm,top=20mm,bottom=20mm]{geometry}
+
+% ========== ИНТЕРВАЛЫ И ОТСТУПЫ ==========
+\usepackage{setspace}
+\onehalfspacing
+
+\AtBeginDocument{
+    \setstretch{1.5}
+}
+
+\usepackage{indentfirst}
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0pt}
+
+% ========== ЗАГОЛОВКИ ==========
+\usepackage{titlesec}
+\usepackage{chngcntr}
+
+\titleformat{\chapter}
+{\normalfont\centering}
+{}        % ← ПУСТО: номера НЕТ
+{0pt}
+{}
+
+\titlespacing*{\chapter}{0pt}{-30pt}{12pt}
+
+% 2. РАЗДЕЛЫ (Нумерация 1, 2, 3... Жирный, абзацный отступ)
+\titleformat{\section}
+{\normalfont\bfseries\raggedright} % Жирный, по левому краю
+{\hspace{1.25cm}\thesection}       % Абзацный отступ перед номером
+{1em}                              % Пробел после номера
+{}
+\titlespacing*{\section}{0pt}{18pt}{18pt}
+
+% 3. ПОДРАЗДЕЛЫ (Нумерация 1.1, 1.2... Жирный, абзацный отступ)
+\titleformat{\subsection}
+{\normalfont\bfseries\raggedright}
+{\hspace{1.25cm}\thesubsection}
+{1em}
+{}
+\titlespacing*{\subsection}{0pt}{0pt}{0pt}
+
+% 4. ПУНКТЫ (Нумерация 1.1.1... БЕЗ ЖИРА, абзацный отступ)
+\titleformat{\subsubsection}
+{\normalfont\raggedright}          % Без жира
+{\hspace{1.25cm}\thesubsubsection}
+{1em}
+{}
+\titlespacing*{\subsubsection}{0pt}{0pt}{0pt}
+
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\counterwithout{section}{chapter}
+% \counterwithout{subsection}{section}
+
+\setcounter{secnumdepth}{3}  % нумеровать до subsubsection (3 уровень)
+\setcounter{tocdepth}{3}
+
+\newcommand{\mainsection}[1]{%
+    \newpage
+    \chapter*{#1} % Ненумерованная секция
+    \addcontentsline{toc}{section}{#1} % Добавляем в TOC без номера
+}
+
+% ========== НУМЕРАЦИЯ СТРАНИЦ ==========
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+
+\fancyhf{}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\fancypagestyle{plain}{
+    \fancyhf{}
+    \fancyfoot[C]{\thepage}
+    \renewcommand{\headrulewidth}{0pt}
+    \renewcommand{\footrulewidth}{0pt}
+}
+
+% ========== СПИСКИ ==========
+\usepackage{enumitem}
+
+\setlist[enumerate]{
+    label=\arabic*),
+    wide,                % Делает номер частью строки
+    leftmargin=0pt,      % Текст после переноса прижат к левому краю
+    listparindent=0pt,   % Убирает лишние отступы внутри пункта
+    labelindent=\parindent, % Устанавливает отступ номера точно как у абзаца
+    labelsep=1em,      % Регулируйте это расстояние (от номера до текста)
+    nosep
+}
+
+% \setlist{
+%     leftmargin=\parindent, % Начало текста списка совпадает с абзацным отступом
+%     itemindent=0.5cm,      % Дополнительный отступ текста от номера (можно варьировать)
+%     labelsep=0.2cm,        % Расстояние от номера до текста
+%     topsep=0pt,
+%     parsep=0pt,
+%     itemsep=0pt,
+%     wide                   % Позволяет тексту при переносе возвращаться к левому краю
+% }
+
+% % Настройка конкретно для enumerate, чтобы были скобки и правильное положение
+% \setlist[enumerate]{
+%     label=\arabic*),
+%     leftmargin=\parindent,
+%     widest=0,
+%     align=left
+% }
+
+% ========== МАТЕМАТИКА ==========
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+\newcommand\m[1]{\begin{pmatrix}#1\end{pmatrix}}
+
+% ========== ПОДПИСИ ==========
+\addto\captionsrussian{
+    \renewcommand{\contentsname}{Содержание}
+    \renewcommand{\figurename}{Рисунок}
+    \renewcommand{\tablename}{Таблица}
+    \renewcommand{\bibname}{Список использованных источников}
+}
+
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+
+\DeclareCaptionLabelSeparator{dash}{~---~}
+\captionsetup{
+    format=plain,
+    labelsep=dash,
+    font={small,stretch=1.5},
+    justification=centering,
+    singlelinecheck=false
+}
+
+\captionsetup[table]{position=above, skip=5pt}
+\captionsetup[figure]{position=below, skip=5pt}
+
+% ========== ОГЛАВЛЕНИЕ ==========
+\usepackage[titles]{tocloft}
+
+\renewcommand{\cfttoctitlefont}{\hfill\normalfont}
+\renewcommand{\cftaftertoctitle}{\hfill}
+
+% с точками
+% \renewcommand{\cftchapleader}{\cftdotfill{\cftdotsep}}
+% \renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+
+% Убираем точки для глав (chapter)
+\renewcommand{\cftchapleader}{\hfill}
+% Убираем точки для разделов (section)
+\renewcommand{\cftsecleader}{\hfill}
+% Убираем точки для подразделов (subsection)
+\renewcommand{\cftsubsecleader}{\hfill}
+% Убираем точки для пунктов (subsubsection)
+\renewcommand{\cftsubsubsecleader}{\hfill}
+
+
+\renewcommand{\cftchapfont}{\normalfont}
+\renewcommand{\cftsecfont}{\normalfont}
+\renewcommand{\cftchappagefont}{\normalfont}
+\renewcommand{\cftsecpagefont}{\normalfont}
+
+\setlength{\cftbeforechapskip}{2pt}
+\setlength{\cftbeforesecskip}{2pt}
+
+% ========== ССЫЛКИ ==========
+\usepackage[
+    unicode=true,
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=black,
+    filecolor=black,
+    urlcolor=black
+]{hyperref}
+
+% ========== КОМАНДЫ ==========
+\newcommand{\makecontents}{
+    \tableofcontents
+    \newpage
+}
+
+\addto\captionsrussian{
+    \renewcommand{\contentsname}{\MakeUppercase{Содержание}}
+}
+
+\newcommand{\annotation}[1]{
+    \chapter*{Аннотация}
+    \addcontentsline{toc}{chapter}{Аннотация}
+    #1
+    \newpage
+}
+
+\newcommand{\eng}[1]{\textit{#1}}
+
+% ========= КАРТИНКИ ============
+\usepackage{caption}
+\captionsetup{font=normal,labelsep=endash}
+
+\newcommand{\image}[3]{
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.75\textwidth]{#1}
+        \caption{#2}
+    \end{figure}
+}
+
+% ========= Таблицы ============
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{xtab}
+
+% Настройка подписей таблиц: сверху, по левому краю, с тире, обычный шрифт
+\captionsetup[table]{
+    position=top,
+    justification=raggedright,
+    singlelinecheck=false,
+    labelsep=endash,  % ставит тире вместо двоеточия
+    font=normal       % обычный шрифт, не жирный
+}
+
+\usepackage{array}
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+
+% ========== ЗАПРЕТ РАЗРЫВОВ ==========
+\clubpenalty=10000
+\widowpenalty=10000
+\brokenpenalty=10000
+
+\endinput
