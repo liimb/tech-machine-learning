@@ -106,6 +106,15 @@
     nosep
 }
 
+\setlist[itemize]{
+    wide,                % Делает маркер частью строки
+    leftmargin=0pt,      % Текст после переноса прижат к левому краю
+    listparindent=0pt,   % Без отступов внутри пункта
+    labelindent=\parindent, % Маркер начинается с красной строки
+    labelsep=1em,        % Расстояние от маркера до текста
+    nosep                % Убирает все вертикальные отступы (до, после и между)
+}
+
 % \setlist{
 %     leftmargin=\parindent, % Начало текста списка совпадает с абзацным отступом
 %     itemindent=0.5cm,      % Дополнительный отступ текста от номера (можно варьировать)
@@ -243,6 +252,30 @@
 
 \usepackage{array}
 \newcolumntype{C}{>{\centering\arraybackslash}X}
+
+\usepackage{listings}
+\usepackage{setspace} % Гарантирует управление интервалами
+
+% ========= Код ============
+\usepackage{verbatim}
+
+% Настраиваем шрифт DejaVu Sans Mono 11pt с одинарным интервалом
+\newcommand{\gostcodefont}{\fontfamily{DejaVuSansMono-TLF}\fontsize{11}{13}\linespread{1.0}\selectfont}
+
+% Переопределяем стандартное окружение verbatim под требования ПЗ
+\let\oldverbatim\verbatim
+\let\endoldverbatim\endverbatim
+
+\renewenvironment{verbatim}{
+    % Уменьшаем отступ сверху: берем чистые 11pt (размер шрифта кода) вместо полуторного интервала текста
+    \vspace{11pt} 
+    \gostcodefont
+    \oldverbatim
+}{
+    \endoldverbatim
+    % Уменьшаем отступ снизу
+    \vspace{11pt}
+}
 
 % ========== ЗАПРЕТ РАЗРЫВОВ ==========
 \clubpenalty=10000
