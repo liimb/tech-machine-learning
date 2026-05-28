@@ -202,6 +202,8 @@
     urlcolor=black
 ]{hyperref}
 
+\usepackage{xurl}
+
 \urlstyle{same}
 \renewcommand{\UrlFont}{\itshape}
 
@@ -226,14 +228,23 @@
 
 % ========= КАРТИНКИ ============
 \usepackage{caption}
-\captionsetup{font=normal,labelsep=endash}
+\captionsetup{font=normal,labelsep=endash,skip=10pt}
 
-\newcommand{\image}[3]{
+% Обнуляем автоматический интервал float, так как он работает асимметрично
+% \setlength{\intextsep}{0pt} 
+
+\newcommand{\image}[3][width=0.75\textwidth, height=0.4\textheight, keepaspectratio]{
+    \par 
+    \addvspace{\baselineskip} 
+    
     \begin{figure}[H]
         \centering
-        \includegraphics[width=0.75\textwidth]{#1}
-        \caption{#2}
+        \includegraphics[#1]{#2} % Применяем настройки размера
+        \caption{#3}
     \end{figure}
+    
+    \par 
+    \addvspace{14pt}  
 }
 
 % ========= Таблицы ============
@@ -268,13 +279,38 @@
 
 \renewenvironment{verbatim}{
     % Уменьшаем отступ сверху: берем чистые 11pt (размер шрифта кода) вместо полуторного интервала текста
-    \vspace{11pt} 
+    \vspace{\baselineskip} 
     \gostcodefont
     \oldverbatim
 }{
     \endoldverbatim
     % Уменьшаем отступ снизу
-    \vspace{11pt}
+    \vspace{\baselineskip}
+}
+
+% ========== ПРИЛОЖЕНИЯ ==========
+\newcommand{\gostappendix}[3]{
+    \newpage
+    
+    % 1. Сбрасываем счетчики для текущего приложения
+    \setcounter{figure}{0}
+    \setcounter{table}{0}
+    \setcounter{lstlisting}{0} 
+
+    % 2. Настраиваем префикс номера (Рисунок А.1, Таблица Б.2 и т.д.)
+    \renewcommand{\thefigure}{#1.\arabic{figure}}
+    \renewcommand{\thetable}{#1.\arabic{table}}
+    \renewcommand{\thelstlisting}{#1.\arabic{lstlisting}}
+
+    % 3. Оформляем заголовок в тексте (по центру, через пустую строку)
+    \begin{center}
+        ПРИЛОЖЕНИЕ #1 \\
+        (#2) \\[1\baselineskip]
+        \textbf{#3}
+    \end{center}
+
+    % 4. Добавляем в содержание одной строкой
+    \addcontentsline{toc}{section}{ПРИЛОЖЕНИЕ #1 #3}
 }
 
 % ========== ЗАПРЕТ РАЗРЫВОВ ==========
